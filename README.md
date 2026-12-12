@@ -272,7 +272,7 @@ python -m http.server 8000 --directory web   # http://localhost:8000
 | M3 전력 예측 | 가동 계획을 넣은 하루 전 전력 예측(회귀) | `10_plan_regression.py` | 완료 |
 | M4 일정 조정 | 피크 시간 부하 이동 시 최대수요·기본요금 절감 계산 | `11_schedule_adjust.py` | 완료 |
 | M5 추천 리포트 | M1~M4 결과를 관리자 화면·근로자 시간표·챗봇(웹)으로 출력 | `12_build_report.py`, `web/` | 완료 |
-<<<<<<< HEAD
+
 =======
 | 모듈           | 역할                                                                       | 스크립트                    | 상태 |
 | -------------- | -------------------------------------------------------------------------- | --------------------------- | ---- |
@@ -281,7 +281,7 @@ python -m http.server 8000 --directory web   # http://localhost:8000
 | M3 전력 예측   | 가동 계획을 넣은 하루 전 전력 예측(회귀)                                   | `10_plan_regression.py`     | 완료 |
 | M4 일정 조정   | 피크 시간 부하 이동 시 최대수요·기본요금 절감 계산                         | `11_schedule_simulation.py` | 완료 |
 | M5 추천 리포트 | M1~M4 결과를 운영 리포트로 출력                                            | –                           | 예정 |
->>>>>>> 4782160943f377f7883b9d82eff37f64169d0219
+
 
 ### M1 가동 캘린더
 
@@ -470,7 +470,7 @@ CV 지표는 early stopping 때문에 약간 낙관적입니다. 각 fold에서 
 - 같은 seed로 다시 실행하면 결과가 그대로 재현됩니다(실험 추가 전후 기존 실험 수치 차이 0).
 
 ### M4 일정 조정
-<<<<<<< HEAD
+
 =======
 
 M3의 하루 전 예측과 가동 계획만으로 "내일" 일정을 짜고, 같은 이동량을 **그날의 실제 전력**에 적용해 효과를 확인합니다. 계획은 예측으로, 평가는 실제로 하는 방식입니다(`11_schedule_adjust.py`, 표준 라이브러리만 사용).
@@ -513,7 +513,6 @@ M1~M4 결과를 `web/` 의 정적 페이지로 보여 줍니다(`12_build_report
 - 화면의 모든 수치는 2021-09-01~09-14 되돌려 보기(시뮬레이션)이며 실제 운영 결과가 아닙니다.
 - **배포(GitHub Pages)**: `.github/workflows/pages.yml`이 `main`에 `web/**`가 올라오면 자동 배포합니다. 저장소 Settings → Pages → Source를 **GitHub Actions**로 한 번 바꿔야 합니다.
 ### M4 일정 조정 시뮬레이션
->>>>>>> 4782160943f377f7883b9d82eff37f64169d0219
 
 M3의 하루 전 예측과 가동 계획만으로 "내일" 일정을 짜고, 같은 이동량을 **그날의 실제 전력**에 적용해 효과를 확인합니다. 계획은 예측으로, 평가는 실제로 하는 방식입니다(`11_schedule_adjust.py`, 표준 라이브러리만 사용).
 
@@ -776,7 +775,7 @@ peak = proba >= meta["classification_threshold"]              # 피크 위험 �
 
 - XGBoost는 `XGBClassifier().load_model(...)`, CatBoost는 `CatBoostClassifier().load_model(...)`로 불러와요.
 - RNN은 `keras.models.load_model("results/5_models/rnn.keras")`로 불러오고, 입력·출력 변환에는 `rnn_scalers.joblib`를 써요.
-<<<<<<< HEAD
+
 ## 주간 계획 입력 → 수정 제안 (13·14, 실험 중)
 
 ```bash
@@ -861,4 +860,4 @@ python 12_build_report.py
   `node check_plan_engine.mjs` 로 파이썬과 예측·이동이 완전히 같은지 확인 (예시 4개 모두 일치).
 - 공유: "공유 링크 복사" → 처음 계획과 달라진 칸만 주소에 담김. 링크를 열면 같은 계획이 열림. CSV 다운로드/불러오기도 가능.
 - 편집할 수 있는 주는 9/15~9/21(다음 주)과 9/8~9/14(백테스트). 데이터가 늘면 14_plan_advisor.py 의 EDITOR_WEEKS 에 새 주를 넣고 --web-examples.
->>>>>>> 4782160943f377f7883b9d82eff37f64169d0219
+
