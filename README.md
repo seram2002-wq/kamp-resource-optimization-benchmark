@@ -26,7 +26,6 @@ kamp/
 ├─ 10_plan_regression.py        # 에이전트 M3: 가동 계획을 넣은 하루 전 전력 예측
 ├─ 11_schedule_adjust.py        # 에이전트 M4: 피크 부하 이동 일정 조정 (표준 라이브러리만 사용)
 ├─ 12_build_report.py           # 에이전트 M5: 웹용 리포트 데이터 생성
-<<<<<<< HEAD
 ├─ web/                         # 관리자·근로자·챗봇 화면 (GitHub Pages로 배포)
 =======
 ├─ 13_week_ahead.py             # 1주 전 계획 연계 전력 예측 (주간 계획용)
@@ -37,7 +36,6 @@ kamp/
 ├─ web/                         # 관리자·근로자·챗봇 화면 (GitHub Pages로 배포)
 ├─ 11_schedule_simulation.py    # 에이전트 M4: 부하 이동 시 최대수요·기본요금 절감 백테스트
 ├─ tariff.json                 # 기본요금 단가 설정 (11·12·14번과 웹 화면이 모두 여기서 읽음)
->>>>>>> 4782160943f377f7883b9d82eff37f64169d0219
 ├─ requirements.txt
 └─ results/                     # 실행하면 자동 생성
    ├─ 1_preprocessing/          # 전처리 결과
