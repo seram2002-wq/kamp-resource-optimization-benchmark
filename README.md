@@ -80,7 +80,6 @@ python 08_operating_calendar.py  # M1 가동 캘린더, 수 초
 python 09_peak_alert.py          # M2 피크 경보, 약 10초 (01·02의 OOF·test 예측과 08 결과 사용)
 python 10_plan_regression.py     # M3 하루 전 전력 예측, 약 50분 (06·08 결과 사용)
 python 11_schedule_adjust.py     # M4 일정 조정, 수 초 (08~10 결과 사용, 표준 라이브러리만 사용)
-<<<<<<< HEAD
 python 12_build_report.py        # M5 웹 데이터 생성 -> web/data/agent_data.js (11 포함 실행)
 =======
 python 11_schedule_simulation.py # M4 일정 조정 백테스트(기본요금 절감), 수 초 (09·10 결과 사용. --oof-only 는 7·8월만)
@@ -91,7 +90,6 @@ python 12_build_report.py        # M5 웹 데이터 생성 -> web/data/agent_dat
 
 # 기본요금 단가가 바뀌면: tariff.json의 price만 고친 뒤 아래 세 개를 다시 실행 (코드는 고치지 않음)
 #   python 11_schedule_simulation.py && python 14_plan_advisor.py --web-examples && python 12_build_report.py
->>>>>>> 4782160943f377f7883b9d82eff37f64169d0219
 
 # 6. 웹 화면 확인 (서버 불필요: web/index.html 을 바로 열어도 되고, 아래처럼 띄워도 됨)
 python -m http.server 8000 --directory web   # http://localhost:8000
